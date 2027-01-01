@@ -1,6 +1,6 @@
-# Uji Partial Edit
+# Uji Partial Edit (judul diganti)
 
-Baris 5 ini sengaja dibuat untuk diuji.
+Baris ini hasil replace_lines.
 
 ## Bagian A
 
