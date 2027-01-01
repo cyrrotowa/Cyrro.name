@@ -248,10 +248,8 @@ html[data-theme=dark][data-ph="4"] #sky::after,html[data-theme=dark][data-ph="5"
   .mtn.a{height:58%;}.mtn.b{height:44%;}.mtn.c{height:30%;}
 }
 
-.cl{position:absolute;left:0;z-index:3;width:200px;height:56px;border-radius:99px;background:rgba(255,255,255,.5);animation:drift2 var(--d) linear infinite;animation-delay:var(--o);will-change:transform;}
-.cl::before,.cl::after{content:'';position:absolute;border-radius:50%;background:inherit;}
-.cl::before{width:84px;height:84px;left:28px;top:-34px;}.cl::after{width:62px;height:62px;right:34px;top:-24px;}
-[data-theme=dark] .cl{background:rgba(150,170,230,.13);}
+.cl{position:absolute;left:0;z-index:3;width:200px;height:96px;margin-top:-34px;background:linear-gradient(#fff 45%,#d9efff);opacity:.68;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 96'%3E%3Cpath d='M36 94C16 94 3 83 3 68C3 54 15 44 30 44C33 30 45 22 59 24C66 10 81 2 98 2C121 2 139 17 142 37C147 33 154 31 161 33C173 36 180 45 179 55C190 57 197 65 197 75C197 86 187 94 172 94Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 96'%3E%3Cpath d='M36 94C16 94 3 83 3 68C3 54 15 44 30 44C33 30 45 22 59 24C66 10 81 2 98 2C121 2 139 17 142 37C147 33 154 31 161 33C173 36 180 45 179 55C190 57 197 65 197 75C197 86 187 94 172 94Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;animation:drift2 var(--d) linear infinite;animation-delay:var(--o);will-change:transform;}
+[data-theme=dark] .cl{background:linear-gradient(#aebcf0 45%,#8796d0);opacity:.17;}
 @keyframes drift2{from{transform:translate3d(-260px,0,0) scale(var(--s))}to{transform:translate3d(calc(100vw + 60px),0,0) scale(var(--s))}}
 .bd{position:absolute;left:0;z-index:3;width:26px;height:9px;fill:none;stroke:rgba(40,70,60,.65);stroke-width:1.6;stroke-linecap:round;animation:fly var(--d) linear infinite;animation-delay:var(--o);will-change:transform;}
 .bd path{transform-box:fill-box;transform-origin:50% 100%;animation:flap .45s ease-in-out infinite alternate;}
@@ -269,7 +267,6 @@ html[data-theme=dark][data-ph="4"] #sky::after,html[data-theme=dark][data-ph="5"
 @keyframes balbob{from{transform:translateY(-5px) rotate(-2deg)}to{transform:translateY(6px) rotate(2deg)}}
 
 html.lite .cl,html.lite .bd,html.lite .tw,html.lite .hp,html.lite .dust,html.lite .balloon,html.lite .s2-wind-btn::after,html.lite #s6::after{display:none!important;}
-.scrolling .cl,.scrolling .bd,.scrolling .bd path,.scrolling .tw,.scrolling .hp,.scrolling .dust,.scrolling .balloon,.scrolling .balloon svg{animation-play-state:paused!important;}
 html.theme-swap *,html.theme-swap *::before,html.theme-swap *::after{transition:none!important;}
 html.wind #sky{filter:brightness(1.12) saturate(1.35);}
 
@@ -409,6 +406,7 @@ nav{
 .mobile-menu.open ul li:nth-child(4) a{animation-delay:.36s;}
 .mobile-menu.open ul li:nth-child(5) a{animation-delay:.42s;}
 .mobile-menu.open ul li:nth-child(6) a{animation-delay:.48s;}
+.mobile-menu.open ul li:nth-child(7) a{animation-delay:.54s;}
 @keyframes menuItemUp{to{opacity:1;transform:translateY(0);}}
 
 .mm-calendar{
@@ -819,6 +817,8 @@ a.ex-box:active{transform:translate(3px,3px);box-shadow:2px 2px 0 #0a0a0a;}
 a.ex-box:hover .ex-go{transform:rotate(-8deg);}
 [data-theme="dark"] a.ex-box{background:#141414;color:#f4f4f0;border-color:#f4f4f0;box-shadow:6px 6px 0 #ccff00;}
 [data-theme="dark"] a.ex-box:hover{box-shadow:9px 9px 0 #ccff00;}
+[data-theme="dark"] a.ex-box:active{box-shadow:2px 2px 0 #ccff00;}
+a.ex-box{-webkit-tap-highlight-color:transparent;}
 [data-theme="dark"] a.ex-box .ex-tx b{color:#f4f4f0;}
 [data-theme="dark"] a.ex-box .ex-chips i{background:#141414;color:#f4f4f0;border-color:#f4f4f0;box-shadow:2px 2px 0 #ccff00;}
 [data-theme="dark"] a.ex-box .ex-go{border-color:#f4f4f0;box-shadow:3px 3px 0 #ccff00;}
@@ -988,6 +988,7 @@ a.ex-box::after{bottom:0;border-top:3px solid #0a0a0a;}
     <li><a href="#s4" onclick="return goToSection(event,'s4')">Games</a></li>
     <li><a href="#s5" onclick="return goToSection(event,'s5')">Quote</a></li>
     <li><a href="https://cyr-library.vercel.app/" data-s="s5c">Library</a></li>
+    <li><a href="/nama/">Asal Nama</a></li>
     <li><a href="#s6" onclick="return goToSection(event,'s6')">Contact</a></li>
   </ul>
   <div class="mobile-menu-socials">
@@ -1185,25 +1186,13 @@ a.ex-box::after{bottom:0;border-top:3px solid #0a0a0a;}
   </div>
 </section>
 
-<!-- ══ FUN FACT: asal nama ══ -->
-<section id="s5b">
-  <div class="ff-wrap">
-    <p class="ff-label">✦ fun fact</p>
-    <div class="ff-card" id="ffCard">
-      <div class="ff-chain" role="group" aria-label="Cirrus menjadi Cirro menjadi Cyrro">
-        <span class="ff-step">Cirrus</span><i class="ff-arrow" aria-hidden="true"></i><span class="ff-step">Cirro</span><i class="ff-arrow" aria-hidden="true"></i><span class="ff-step ff-last">Cyrro</span>
-      </div>
-      <a class="ff-link" href="/nama/">Baca selengkapnya <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-</section>
 
 <!-- ══ EKSTRA: LIBRARY ══ -->
 <section id="s5c">
   <div class="ff-wrap" id="exWrap">
     <h2 class="ex-title">Ekstra<span>:</span></h2>
     <a class="ex-box" href="https://cyr-library.vercel.app/" aria-label="Buka Cyrro Library">
-      <span class="ex-tx"><b>Library</b><span class="ex-chips" aria-hidden="true"><i>🎮 Mini game</i><i>🎵 Playlist</i><i>🧰 Tool</i></span></span>
+      <span class="ex-tx"><b>Library</b></span>
       <span class="ex-go" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></span>
     </a>
   </div>
