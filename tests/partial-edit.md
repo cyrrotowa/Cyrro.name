@@ -13,5 +13,7 @@ Baris baru hasil INSERT.
 Isi bagian B baris ketiga.
 
 ## Bagian C
+Ini isi BARU section C dari edit_section.
 
-Ini bagian terakhir, buat ngetes edit section.
+- poin satu
+- poin dua
